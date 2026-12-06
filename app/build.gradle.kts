@@ -18,7 +18,7 @@ android {
         versionName = "0.1"
         buildConfigField("String", "BRIDGE_TOKEN", "\"$bridgeToken\"")
         // The S23, and the emulator it's tested on.
-        ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
+        ndk { abiFilters += listOf("armeabi-v7a") }
     }
     buildFeatures { buildConfig = true }
     compileOptions {
